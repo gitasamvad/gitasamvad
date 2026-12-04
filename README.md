@@ -5,7 +5,20 @@
 
 *An interactive, multilingual exploration of the timeless dialogue on duty, devotion, and liberation.*
 
+[![Website](https://img.shields.io/badge/Website-go.shrimadbhagavadgita.org-orange?style=for-the-badge)](https://go.shrimadbhagavadgita.org)
+[![Web App](https://img.shields.io/badge/Web_App-shrimad.bhagavad.gita.app-blue?style=for-the-badge)](https://shrimad.bhagavad.gita.app)
+[![Google Play](https://img.shields.io/badge/Google_Play-Download_App-green?style=for-the-badge&logo=google-play)](https://play.google.com/store/apps/details?id=com.amitpuri.gita)
+
 </div>
+
+---
+
+## 🔗 App Links & Contact
+
+* **Web App:** [shrimad.bhagavad.gita.app](https://shrimad.bhagavad.gita.app)
+* **Portal / Website:** [go.shrimadbhagavadgita.org](https://go.shrimadbhagavadgita.org)
+* **Google Play Store:** [Gita Samvad on Google Play](https://play.google.com/store/apps/details?id=com.amitpuri.gita)
+* **Email:** [shrimadbhagavadgitasamvad@gmail.com](mailto:shrimadbhagavadgitasamvad@gmail.com)
 
 ---
 
