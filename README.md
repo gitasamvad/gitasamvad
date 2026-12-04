@@ -5,6 +5,14 @@
 
 *An interactive, multilingual exploration of the timeless dialogue on duty, devotion, and liberation.*
 
+---
+
+🌈 100% Free · No Ads · Privacy First
+
+🙋‍♀️ Deepen Your Spiritual Journey Today
+
+---
+
 [![Website](https://img.shields.io/badge/Website-go.shrimadbhagavadgita.org-orange?style=for-the-badge)](https://go.shrimadbhagavadgita.org)
 [![Instagram](https://img.shields.io/badge/Instagram-@shrimad.bhagavad.gita.app-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/shrimad.bhagavad.gita.app)
 [![Google Play](https://img.shields.io/badge/Google_Play-Download_App-green?style=for-the-badge&logo=google-play)](https://play.google.com/store/apps/details?id=com.amitpuri.gita)
